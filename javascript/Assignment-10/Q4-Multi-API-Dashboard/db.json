@@ -1,0 +1,78 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Aarav"
+    },
+    {
+      "id": 2,
+      "name": "Meera"
+    },
+    {
+      "id": 3,
+      "name": "Rohan"
+    },
+    {
+      "id": 4,
+      "name": "Ananya"
+    },
+    {
+      "id": 5,
+      "name": "Kabir"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "userId": 1,
+      "total": 120
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "total": 85
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "total": 240
+    },
+    {
+      "id": 4,
+      "userId": 1,
+      "total": 60
+    },
+    {
+      "id": 5,
+      "userId": 4,
+      "total": 175
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Backpack",
+      "price": 109.95
+    },
+    {
+      "id": 2,
+      "name": "T-Shirt",
+      "price": 22.3
+    },
+    {
+      "id": 3,
+      "name": "Headphones",
+      "price": 59.99
+    },
+    {
+      "id": 4,
+      "name": "Shoes",
+      "price": 74.5
+    },
+    {
+      "id": 5,
+      "name": "Bottle",
+      "price": 15.0
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Existing User One",
+      "email": "aarav@example.com"
+    },
+    {
+      "id": 2,
+      "name": "Existing User Two",
+      "email": "meera@example.com"
+    },
+    {
+      "id": 3,
+      "name": "Existing User Three",
+      "email": "rohan@example.com"
+    },
+    {
+      "id": 4,
+      "name": "Existing User Four",
+      "email": "ananya@example.com"
+    },
+    {
+      "id": 5,
+      "name": "Existing User Five",
+      "email": "kabir@example.com"
+    }
+  ]
+}

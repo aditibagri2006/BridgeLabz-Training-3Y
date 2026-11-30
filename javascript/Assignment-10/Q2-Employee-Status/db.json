@@ -1,0 +1,29 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "Aarav Sharma",
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "name": "Meera Singh",
+      "status": "inactive"
+    },
+    {
+      "id": 3,
+      "name": "Rohan Das",
+      "status": "active"
+    },
+    {
+      "id": 4,
+      "name": "Ananya Rai",
+      "status": "inactive"
+    },
+    {
+      "id": 5,
+      "name": "Kabir Verma",
+      "status": "active"
+    }
+  ]
+}
